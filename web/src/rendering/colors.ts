@@ -1,0 +1,17 @@
+export const COLORS = {
+  EMPTY: "#ffffff",
+  AGENT: "#ef4444",
+  OBSTACLE: "#1a1a1a",
+  VISITED: "#3b82f6",
+  GOAL: "#22c55e",
+  GRID_LINE: "#d1d5db",
+  BACKGROUND: "#ffffff",
+  Q_ARROW: "#1e40af",
+  Q_ARROW_LOW: "#93c5fd",
+  TEXT: "#374151",
+  CONTROLS_BG: "#f1f5f9",
+  BUTTON: "#2563eb",
+  BUTTON_HOVER: "#1d4ed8",
+  BUTTON_STOP: "#dc2626",
+  BUTTON_RESET: "#6b7280",
+} as const;
